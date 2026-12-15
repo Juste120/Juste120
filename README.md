@@ -1,88 +1,67 @@
-# Hi, I'm PAKOU Komi Juste 👋
+<img src="images/juste.png" alt="Photo of Juste" width="150" align="right">
 
-### Full Stack Developer | Java · Spring Boot · Angular | DevOps Enthusiast
-📍 Lomé, Togo 🇹🇬 · 💼 NITCH-CORP
+### Hi, I'm Juste
 
----
+I'm a full stack developer from Lomé, Togo. Most days I write Java with Spring Boot on
+the backend and Angular on the front, and I like seeing a project all the way through,
+from the first database table to the moment it runs in production.
 
-## 🚀 About Me
+Right now I work at **digi.job** on the digitalisation of public services, where I model
+business processes and automate them with Camunda. Before that I spent a year at
+**NITCH-CORP** building four modules of TITAN, a marketplace for West Africa.
 
-Passionate Full Stack Developer with 2+ years of experience building
-scalable REST APIs and dynamic web applications.
-Currently working at NITCH-CORP on **Projet TITAN** — a multi-service
-marketplace for West Africa built with Spring Modulith.
+On the side, I build tools I actually need, and I write about Java on
+[Medium](https://medium.com/@pakoujuste2019).
 
-- 🔭 Currently working on **Projet TITAN** (marketplace multi-services)
-- 🌱 Currently learning **Redis · Kubernetes · CI/CD**
-- 💬 Ask me about **Spring Boot, Angular, PostgreSQL, Docker**
-- 📫 Reach me at **pakoujuste2019@gmail.com**
-- 🌐 Portfolio : **[portfolio.pakoujuste.com](https://portfolio.pakoujuste.com)**
+<br clear="right">
 
----
+## Things I've built
 
-## 🛠️ Tech Stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/jobpilot.webp" alt="JobPilot dashboard">
+      <p><b>JobPilot</b> — collects job offers that match my profile, scores them and helps me
+      write a tailored CV and cover letter for each one.<br>
+      <sub>Spring Boot · Angular · PostgreSQL</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/studypilot.webp" alt="StudyPilot dashboard">
+      <p><b>StudyPilot</b> — keeps track of study-abroad programmes, scholarships,
+      language tests and deadlines in one place.<br>
+      <sub>Spring Boot · Angular · PostgreSQL</sub></p>
+    </td>
+  </tr>
+</table>
 
-**Backend**
+These two are private, more screenshots are on my [portfolio](https://portfolio.pakoujuste.com/projects).
+Some of my open-source work:
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+- **[DocMint](https://github.com/Juste120/DocMint)** — a Java library that turns HTML templates into
+  invoices, receipts and certificates (PDF, Excel, Word). Born from writing the same PDF code
+  on every project.
+- **[KYC Platform](https://github.com/Juste120/Kyc-plateform)** — customer identity checks, split into
+  modules with Spring Modulith.
+- **[Event API](https://github.com/Juste120/Event-api)** — event bookings with PDF tickets and QR codes.
+- **[Secure File Management](https://github.com/Juste120/secure-file-management-system)** — file sharing
+  with versions, expiring links and MinIO storage.
 
-**Frontend**
+## What I work with
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![PrimeNG](https://img.shields.io/badge/PrimeNG-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+Java, Spring Boot, Angular, TypeScript, PostgreSQL, MongoDB, Docker, GitLab CI and GitHub Actions.
+I'm also certified Kubernetes and Cloud Native Associate (KCNA).
 
-**Database**
+## Latest articles
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<!-- BLOG-POST-LIST:START -->
+- [The Leading Zero, the Missing L, and Where var Won’t Go](https://medium.com/@pakoujuste2019/the-leading-zero-the-missing-l-and-where-var-wont-go-779191e0a356)
+- [Object Initialization: Where Your Field Is Still Null](https://medium.com/@pakoujuste2019/object-initialization-where-your-field-is-still-null-2fd83c58ce62)
+- [Packages and Imports: Where the Compiler Stops Looking](https://medium.com/@pakoujuste2019/packages-and-imports-where-the-compiler-stops-looking-78dd90875364)
+<!-- BLOG-POST-LIST:END -->
 
-**DevOps & Tools**
+## Say hello
 
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Juste120&theme=tokyonight" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Juste120&theme=tokyonight" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Juste120&theme=tokyonight" width="32%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Juste120&theme=tokyonight" width="32%" />
-</p>
-
----
-
-## 🏆 Featured Projects
-
-| Projet | Description | Stack |
-|--------|-------------|-------|
-| [🛒 Projet TITAN](https://pakoujuste.vercel.app) | Marketplace multi-services Afrique de l'Ouest | Spring Modulith · Angular · PostgreSQL |
-| [📚 Online Bookstore](https://github.com/Juste120/online-bookstore-management-system) | Enterprise backend REST API | Spring Boot · PostgreSQL · Docker |
-| [🔒 Secure File Management](https://github.com/Juste120/secure-file-management-system) | Secure file system avec MinIO | Spring Boot · MinIO · JWT |
-| [🌳 Family Tree](https://github.com/Juste120/family-tree) | Application arbre généalogique | Spring Boot · Neo4j |
-| [🏨 ChambrePro](https://github.com/Juste120/ChambrePro) | API réservation de chambres | Spring Boot · PostgreSQL |
-
----
-
-## 📫 Connect with Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-pakoujuste.vercel.app-teal?style=for-the-badge&logo=vercel)](https://pakoujuste.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pakou--komi--juste-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/pakou-komi-juste-941536314)
-[![GitLab](https://img.shields.io/badge/GitLab-Juste120-FC6D26?style=for-the-badge&logo=gitlab)](https://gitlab.com/Juste120)
-[![Email](https://img.shields.io/badge/Email-pakoujuste2019@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:pakoujuste2019@gmail.com)
+I'm always happy to talk about a project or an opportunity:
+[pakoujuste2019@gmail.com](mailto:pakoujuste2019@gmail.com) ·
+[LinkedIn](https://www.linkedin.com/in/komi-juste-pakou-941536314) ·
+[Portfolio](https://portfolio.pakoujuste.com)
