@@ -52,8 +52,9 @@ Some of my open-source work:
 
 ## What I work with
 
-Java and Spring Boot for the backend, Angular and TypeScript for the frontend, PostgreSQL for
-the data, Docker and Git to ship it.
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,angular,ts,postgres,docker,git&theme=light" alt="Java, Spring Boot, Angular, TypeScript, PostgreSQL, Docker, Git">
+</p>
 
 ## Certifications
 
