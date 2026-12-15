@@ -13,6 +13,11 @@ In the evenings I'm building **Lignée**, a web app that helps Togolese and West
 families keep their family tree and their memories in one private place. I also write
 about Java on [Medium](https://medium.com/@pakoujuste2019).
 
+**[See my portfolio](https://portfolio.pakoujuste.com)** ·
+[Projects](https://portfolio.pakoujuste.com/projects) ·
+[Certifications](https://portfolio.pakoujuste.com/certifications) ·
+[Articles](https://portfolio.pakoujuste.com/reading)
+
 <br clear="right">
 
 ## Things I've built
@@ -49,6 +54,16 @@ Some of my open-source work:
 
 Java and Spring Boot for the backend, Angular and TypeScript for the frontend, PostgreSQL for
 the data, Docker and Git to ship it.
+
+## Certifications
+
+- **Kubernetes and Cloud Native Associate (KCNA)** — The Linux Foundation
+- **IBM DevOps and Software Engineering** — Professional Certificate, IBM on Coursera
+- **CCNA: Introduction to Networks** — Cisco
+- **Claude 101** — Anthropic
+
+All my badges are on [my portfolio](https://portfolio.pakoujuste.com/certifications) and on
+[Credly](https://www.credly.com/users/pakou-komi-juste/badges).
 
 ## Latest articles
 
