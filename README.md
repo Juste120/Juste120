@@ -69,9 +69,9 @@ All my badges are on [my portfolio](https://portfolio.pakoujuste.com/certificati
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
-- [The Leading Zero, the Missing L, and Where var Won’t Go](https://medium.com/@pakoujuste2019/the-leading-zero-the-missing-l-and-where-var-wont-go-779191e0a356)
-- [Object Initialization: Where Your Field Is Still Null](https://medium.com/@pakoujuste2019/object-initialization-where-your-field-is-still-null-2fd83c58ce62)
-- [Packages and Imports: Where the Compiler Stops Looking](https://medium.com/@pakoujuste2019/packages-and-imports-where-the-compiler-stops-looking-78dd90875364)
+- [When an Object Becomes Eligible for Garbage Collection](https://medium.com/@pakoujuste2019/when-an-object-becomes-eligible-for-garbage-collection-c1432830b4be?source=rss-8130d7fd7e3f------2)
+- [Where a Variable Stops Existing](https://medium.com/@pakoujuste2019/where-a-variable-stops-existing-e4cafec6f995?source=rss-8130d7fd7e3f------2)
+- [The Leading Zero, the Missing L, and Where var Won’t Go](https://medium.com/@pakoujuste2019/the-leading-zero-the-missing-l-and-where-var-wont-go-779191e0a356?source=rss-8130d7fd7e3f------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Say hello
