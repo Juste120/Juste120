@@ -69,9 +69,9 @@ All my badges are on [my portfolio](https://portfolio.pakoujuste.com/certificati
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
-- [When x = x++ Leaves x Unchanged](https://medium.com/@pakoujuste2019/when-x-x-leaves-x-unchanged-9836d23cd8d5?source=rss-8130d7fd7e3f------2)
-- [When an Object Becomes Eligible for Garbage Collection](https://medium.com/@pakoujuste2019/when-an-object-becomes-eligible-for-garbage-collection-c1432830b4be?source=rss-8130d7fd7e3f------2)
-- [Where a Variable Stops Existing](https://medium.com/@pakoujuste2019/where-a-variable-stops-existing-e4cafec6f995?source=rss-8130d7fd7e3f------2)
+- [What == Really Compares in Java](https://medium.com/@pakoujuste2019/what-really-compares-in-java-50692943a398?source=rss-8130d7fd7e3f------2)
+- [Why x += 1.9 Compiles in Java](https://medium.com/@pakoujuste2019/why-x-1-9-compiles-in-java-0b53013cca14?source=rss-8130d7fd7e3f------2)
+- [Why short * short Is an int in Java](https://medium.com/@pakoujuste2019/why-short-short-is-an-int-in-java-8d0337d560d3?source=rss-8130d7fd7e3f------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Say hello
