@@ -69,9 +69,9 @@ All my badges are on [my portfolio](https://portfolio.pakoujuste.com/certificati
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [When the Right Side Never Runs in Java](https://medium.com/@pakoujuste2019/when-the-right-side-never-runs-in-java-b115b33d126c?source=rss-8130d7fd7e3f------2)
+- [Why ~70 Is -71 in Java](https://medium.com/@pakoujuste2019/why-70-is-71-in-java-688002fdac42?source=rss-8130d7fd7e3f------2)
 - [What == Really Compares in Java](https://medium.com/@pakoujuste2019/what-really-compares-in-java-50692943a398?source=rss-8130d7fd7e3f------2)
-- [Why x += 1.9 Compiles in Java](https://medium.com/@pakoujuste2019/why-x-1-9-compiles-in-java-0b53013cca14?source=rss-8130d7fd7e3f------2)
-- [Why short * short Is an int in Java](https://medium.com/@pakoujuste2019/why-short-short-is-an-int-in-java-8d0337d560d3?source=rss-8130d7fd7e3f------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Say hello
