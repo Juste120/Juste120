@@ -69,9 +69,9 @@ All my badges are on [my portfolio](https://portfolio.pakoujuste.com/certificati
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [When an if Ignores Your Indentation in Java](https://medium.com/@pakoujuste2019/when-an-if-ignores-your-indentation-in-java-37a32d387579?source=rss-8130d7fd7e3f------2)
 - [When the Right Side Never Runs in Java](https://medium.com/@pakoujuste2019/when-the-right-side-never-runs-in-java-b115b33d126c?source=rss-8130d7fd7e3f------2)
 - [Why ~70 Is -71 in Java](https://medium.com/@pakoujuste2019/why-70-is-71-in-java-688002fdac42?source=rss-8130d7fd7e3f------2)
-- [What == Really Compares in Java](https://medium.com/@pakoujuste2019/what-really-compares-in-java-50692943a398?source=rss-8130d7fd7e3f------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Say hello
