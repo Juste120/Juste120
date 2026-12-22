@@ -69,9 +69,9 @@ All my badges are on [my portfolio](https://portfolio.pakoujuste.com/certificati
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
-- [When an if Ignores Your Indentation in Java](https://medium.com/@pakoujuste2019/when-an-if-ignores-your-indentation-in-java-37a32d387579?source=rss-8130d7fd7e3f------2)
-- [When the Right Side Never Runs in Java](https://medium.com/@pakoujuste2019/when-the-right-side-never-runs-in-java-b115b33d126c?source=rss-8130d7fd7e3f------2)
-- [Why ~70 Is -71 in Java](https://medium.com/@pakoujuste2019/why-70-is-71-in-java-688002fdac42?source=rss-8130d7fd7e3f------2)
+- [How a Java for Loop Counts, and Where It Stops](https://medium.com/@pakoujuste2019/how-a-java-for-loop-counts-and-where-it-stops-249469539e58?source=rss-8130d7fd7e3f------2)
+- [When a Java Loop Runs Zero Times, Once, or Forever](https://medium.com/@pakoujuste2019/when-a-java-loop-runs-zero-times-once-or-forever-fd5f3fd1fabd?source=rss-8130d7fd7e3f------2)
+- [When a switch Chooses by Type in Java](https://medium.com/@pakoujuste2019/when-a-switch-chooses-by-type-in-java-9f9b4b56012e?source=rss-8130d7fd7e3f------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Say hello
