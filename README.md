@@ -69,9 +69,9 @@ All my badges are on [my portfolio](https://portfolio.pakoujuste.com/certificati
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
-- [How a Java for Loop Counts, and Where It Stops](https://medium.com/@pakoujuste2019/how-a-java-for-loop-counts-and-where-it-stops-249469539e58?source=rss-8130d7fd7e3f------2)
-- [When a Java Loop Runs Zero Times, Once, or Forever](https://medium.com/@pakoujuste2019/when-a-java-loop-runs-zero-times-once-or-forever-fd5f3fd1fabd?source=rss-8130d7fd7e3f------2)
-- [When a switch Chooses by Type in Java](https://medium.com/@pakoujuste2019/when-a-switch-chooses-by-type-in-java-9f9b4b56012e?source=rss-8130d7fd7e3f------2)
+- [When a Java + Adds, and When It Glues](https://medium.com/@pakoujuste2019/when-a-java-adds-and-when-it-glues-30a3baef6869?source=rss-8130d7fd7e3f------2)
+- [Where a Java break, continue and Label Really Jump](https://medium.com/@pakoujuste2019/where-a-java-break-continue-and-label-really-jump-dc67995cb5c9?source=rss-8130d7fd7e3f------2)
+- [What a Java for-each Loop Can Loop Over, and What It Can’t Change](https://medium.com/@pakoujuste2019/what-a-java-for-each-loop-can-loop-over-and-what-it-cant-change-fe92ced09a66?source=rss-8130d7fd7e3f------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Say hello
