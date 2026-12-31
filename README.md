@@ -69,9 +69,9 @@ All my badges are on [my portfolio](https://portfolio.pakoujuste.com/certificati
 ## Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [The Java Class That Really Changes Its Text](https://medium.com/@pakoujuste2019/the-java-class-that-really-changes-its-text-5693b3acba19?source=rss-8130d7fd7e3f------2)
 - [Why No Java String Method Changes the String](https://medium.com/@pakoujuste2019/why-no-java-string-method-changes-the-string-b64614ad932f?source=rss-8130d7fd7e3f------2)
 - [Where a Java String Index Stops](https://medium.com/@pakoujuste2019/where-a-java-string-index-stops-23e2336e01e5?source=rss-8130d7fd7e3f------2)
-- [When a Java + Adds, and When It Glues](https://medium.com/@pakoujuste2019/when-a-java-adds-and-when-it-glues-30a3baef6869?source=rss-8130d7fd7e3f------2)
 <!-- BLOG-POST-LIST:END -->
 
 ## Say hello
